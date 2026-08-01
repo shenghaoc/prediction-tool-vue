@@ -10,7 +10,7 @@
 		"typecheck": "nuxt typecheck"
 	},
 	"devDependencies": {
-		"@cloudflare/workers-types": "^4.20260701.1",
+		"@cloudflare/workers-types": "^5.20260728.1",
 		"@iconify-json/heroicons": "^1.2.3",
 		"@nuxt/eslint": "1.16.0",
 		"eslint": "10.6.0",
