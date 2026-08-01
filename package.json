@@ -18,7 +18,7 @@
 		"prettier": "3.9.4",
 		"typescript": "^6.0.3",
 		"vue-tsc": "^3.3.6",
-		"wrangler": "^4.106.0"
+		"wrangler": "^4.115.0"
 	},
 	"dependencies": {
 		"@js-temporal/polyfill": "^0.5.1",
