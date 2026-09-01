@@ -12,9 +12,9 @@
 	"devDependencies": {
 		"@cloudflare/workers-types": "^4.20260701.1",
 		"@iconify-json/heroicons": "^1.2.3",
-		"@nuxt/eslint": "1.16.0",
+		"@nuxt/eslint": "1.17.0",
 		"eslint": "10.6.0",
-		"nuxt": "^4.4.8",
+		"nuxt": "^4.5.2",
 		"prettier": "3.9.4",
 		"typescript": "^6.0.3",
 		"vue-tsc": "^3.3.6",
@@ -22,7 +22,7 @@
 	},
 	"dependencies": {
 		"@js-temporal/polyfill": "^0.5.1",
-		"@nuxt/ui": "^4.9.0",
+		"@nuxt/ui": "^4.11.0",
 		"@nuxtjs/i18n": "^10.4.0",
 		"@tailwindcss/vite": "^4.3.0",
 		"@tanstack/vue-form": "^1.33.0",
